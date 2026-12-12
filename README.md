@@ -37,19 +37,19 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="https://haylenengine.com/"><img src="assets/haylen.svg" width="120" height="120" alt="Haylen"></a>
+      <a href="https://haylenengine.com/"><img src="extras/images/haylen.svg" width="120" height="120" alt="Haylen"></a>
       <br><b>Haylen</b>
       <br>Cross-platform engine for games and applications.
       <br><a href="https://haylenengine.com/">Website</a> · <a href="https://github.com/haylen-org/haylen">GitHub</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://varn.pages.dev/"><img src="assets/varn.svg" width="120" height="120" alt="Varn"></a>
+      <a href="https://varn.pages.dev/"><img src="extras/images/varn.svg" width="120" height="120" alt="Varn"></a>
       <br><b>Varn</b>
       <br>Cross-platform Lua runtime for building complete applications.
       <br><a href="https://varn.pages.dev/">Website</a> · <a href="https://github.com/varn-org/varn">GitHub</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://cloudfye.com/"><img src="https://builderx.dev/logo.svg" width="120" alt="Cloudfye"></a>
+      <a href="https://cloudfye.com/"><img src="https://cloudfye.com/logo.svg" width="120" alt="Cloudfye"></a>
       <br><b>Cloudfye</b>
       <br>Browser-based development platform powered by WebAssembly.
       <br><a href="https://cloudfye.com/">Website</a>
