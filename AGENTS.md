@@ -35,6 +35,7 @@ Always use the owner's skills from [paulocoutinhox/skills](https://github.com/pa
 - Write all repository content, code examples, comments, filenames and commit messages in English. Communicate with the owner in Brazilian Portuguese unless requested otherwise.
 - Use clear, concise, natural English. Keep the profile easy to scan rather than turning it into a long résumé or product catalog.
 - Use the owner's established name, product names and terminology. Do not invent professional claims, social accounts, project capabilities, links, statistics or affiliations.
+- Describe the owner as co-founder of Ubook and founder of Naavod, an independent software studio for mobile apps, web platforms and AI-powered products. Keep the introduction focused on founder roles rather than current employment arrangements.
 - Preserve existing verified information and unrelated owner changes. Remove or replace existing content only when the task requires it.
 - Keep paragraphs on one source line, use language identifiers on fenced code blocks, and avoid redundant sections or decorative noise.
 

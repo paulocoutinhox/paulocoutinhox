@@ -14,7 +14,7 @@
 <td>
 
 - 👨‍💻 Software engineer and technical leader building mobile apps, engines, developer tools and AI products.
-- 🏢 Co-founder of [Ubook](https://ubook.com/) and working at [Naavod](https://naavod.com/).
+- 🏢 Co-founder of [Ubook](https://ubook.com/) and founder of [Naavod](https://naavod.com/), an independent software studio for mobile apps, web platforms and AI-powered products.
 - 🤝 Passionate about open source and cross-platform development.
 - 🌐 Explore my work at [paulox.dev](https://paulox.dev/) or browse [my repositories](https://github.com/paulocoutinhox?tab=repositories).
 - 📫 Reach me at **paulocoutinhox@gmail.com**.
