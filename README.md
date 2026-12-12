@@ -73,6 +73,20 @@
 
 </td></tr></table>
 
+<h3 align="center">🤖 Paulo Skills</h3>
+
+[Paulo Skills](https://github.com/paulocoutinhox/skills) is a collection of reusable skills for AI coding agents, including Google Antigravity.
+
+Install all skills for your Antigravity user account with the [Skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later):
+
+```bash
+npx skills add paulocoutinhox/skills -g -a antigravity -s '*' -y
+```
+
+The skills are installed in `~/.gemini/config/skills/`. In Antigravity, ask the agent to use a skill by name, for example: "Use the code-developer skill to implement this feature."
+
+Run the same installation command to update the collection. See the [installation guide](https://github.com/paulocoutinhox/skills/blob/main/docs/installation.md) for more options.
+
 <h3 align="center">🏢 Organizations</h3>
 
 <table align="center"><tr><td>
