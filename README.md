@@ -37,29 +37,23 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="https://haylenengine.com/"><img src="https://raw.githubusercontent.com/haylen-org/haylen/main/extras/images/symbol.svg" width="100" height="100" alt="Haylen"></a>
+      <a href="https://haylenengine.com/"><img src="assets/haylen.svg" width="120" height="120" alt="Haylen"></a>
+      <br><b>Haylen</b>
+      <br>Cross-platform engine for games and applications.
+      <br><a href="https://haylenengine.com/">Website</a> · <a href="https://github.com/haylen-org/haylen">GitHub</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://varn.pages.dev/"><img src="https://raw.githubusercontent.com/varn-org/varn/main/extras/images/logo.png" width="100" height="100" alt="Varn"></a>
+      <a href="https://varn.pages.dev/"><img src="assets/varn.svg" width="120" height="120" alt="Varn"></a>
+      <br><b>Varn</b>
+      <br>Cross-platform Lua runtime for building complete applications.
+      <br><a href="https://varn.pages.dev/">Website</a> · <a href="https://github.com/varn-org/varn">GitHub</a>
     </td>
     <td align="center" width="33%">
-      <strong>BuilderX</strong>
+      <a href="https://cloudfye.com/"><img src="https://builderx.dev/logo.svg" width="120" alt="Cloudfye"></a>
+      <br><b>Cloudfye</b>
+      <br>Browser-based development platform powered by WebAssembly.
+      <br><a href="https://cloudfye.com/">Website</a>
     </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Haylen</b></td>
-    <td align="center"><b>Varn</b></td>
-    <td align="center"><b>BuilderX</b></td>
-  </tr>
-  <tr>
-    <td align="center">Cross-platform engine for games and applications.</td>
-    <td align="center">Cross-platform Lua runtime for building complete applications.</td>
-    <td align="center">Browser-based IDE for building and running software with WebAssembly.</td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://haylenengine.com/">Website</a> · <a href="https://github.com/haylen-org/haylen">GitHub</a></td>
-    <td align="center"><a href="https://varn.pages.dev/">Website</a> · <a href="https://github.com/varn-org/varn">GitHub</a></td>
-    <td align="center"><a href="https://langstudio.dev/">Website</a></td>
   </tr>
 </table>
 
