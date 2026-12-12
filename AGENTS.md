@@ -21,7 +21,8 @@ Always use the owner's skills from [paulocoutinhox/skills](https://github.com/pa
 └── extras/
     └── images/
         ├── haylen.svg
-        └── varn.svg
+        ├── varn.svg
+        └── cloudfye.svg
 ```
 
 - Keep the profile content in the root `README.md` and all repository-wide agent instructions in the root `AGENTS.md`.
@@ -46,9 +47,8 @@ Preserve the compact layout of the current profile. The order of the main sectio
 3. Compact introduction and support links for GitHub Sponsors and Ko-fi.
 4. Featured Projects.
 5. Projects, grouped by category.
-6. Paulo Skills, with concise Antigravity installation and usage instructions.
-7. Organizations, grouped by category.
-8. Centered GitHub contribution streak.
+6. Organizations, grouped by category.
+7. Centered GitHub contribution streak.
 
 Do not add a dedicated languages or technologies section, large technology-icon grids, oversized badges, extra statistics panels or verbose biography sections. Keep the current visual hierarchy and modest emoji usage. Keep existing social and support links unless the owner requests a change or a verified correction is necessary.
 
@@ -73,7 +73,7 @@ Use the name `Cloudfye` and the domain `cloudfye.com`. Do not use the former Bui
 - Do not add background rectangles, decorative cards, extra frames or alternating table rows for the logos. Preserve the official artwork and avoid cropping meaningful elements.
 - Keep SVGs self-contained, without external images, fonts, scripts or remote resource references. Check XML validity, dimensions, transparency, and actual visual output before replacing any asset.
 - The official Haylen symbol comes from [Haylen's symbol SVG](https://github.com/haylen-org/haylen/blob/main/extras/images/symbol.svg). The official Varn wordmark comes from [Varn's logo SVG](https://github.com/varn-org/varn/blob/main/extras/images/logo.svg). Both have local normalized copies.
-- The official Cloudfye source is [cloudfye.com/logo.svg](https://cloudfye.com/logo.svg). The current README still references that external URL because the source file has not yet been retrieved. When it is available, save and normalize the actual SVG locally, update the README to the local path, and verify that the logo renders. Until then, preserve the existing working reference rather than creating an empty, fabricated or broken local asset.
+- The official Cloudfye logo is supplied by the owner and stored as a normalized local SVG. Preserve its artwork and colors.
 - Dynamic social badges, visitor counters, the contribution streak and support badges are intentional external services. The local-asset rule concerns project logos and static artwork, not these dynamic services.
 
 ## Project and organization catalogs
@@ -88,13 +88,7 @@ Keep the other projects in the existing compact categories: C++ & Cross-Platform
 
 ## Paulo Skills documentation
 
-Keep a short dedicated section linking to [Paulo Skills](https://github.com/paulocoutinhox/skills). Document the verified installation procedure for Google Antigravity using the Skills CLI, with Node.js 22.20 or later as currently documented by the skills repository.
-
-```bash
-npx skills add paulocoutinhox/skills -g -a antigravity -s '*' -y
-```
-
-The documented user-scope directory is `~/.gemini/config/skills/`. Explain that the user can ask Antigravity to use a named skill, for example `code-developer`, and can run the same installation command to refresh the collection. Link to the official [installation guide](https://github.com/paulocoutinhox/skills/blob/main/docs/installation.md). Recheck the upstream documentation before changing the command, prerequisites, directory or invocation instructions. Do not invent client-specific syntax.
+List [Paulo Skills](https://github.com/paulocoutinhox/skills) only in the AI & Agents project catalog. Keep installation commands, client-specific usage and tutorials in the Skills repository, not in the profile README.
 
 ## Git and delivery policy
 

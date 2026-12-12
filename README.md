@@ -49,7 +49,7 @@
       <br><a href="https://varn.pages.dev/">Website</a> · <a href="https://github.com/varn-org/varn">GitHub</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://cloudfye.com/"><img src="https://cloudfye.com/logo.svg" width="120" alt="Cloudfye"></a>
+      <a href="https://cloudfye.com/"><img src="extras/images/cloudfye.svg" width="120" height="120" alt="Cloudfye"></a>
       <br><b>Cloudfye</b>
       <br>Browser-based development platform powered by WebAssembly.
       <br><a href="https://cloudfye.com/">Website</a>
@@ -72,20 +72,6 @@
 🎮 **Game Development** — [Godot-X](https://github.com/godot-x) · [Firebase](https://github.com/godot-x/firebase) · [RevenueCat](https://github.com/godot-x/revenuecat) · [Toast](https://github.com/godot-x/toast) · [SafeAreaX](https://github.com/godot-x/safe-area) · [Native Bridge](https://github.com/godot-x/native-bridge) · [ATT](https://github.com/godot-x/att)
 
 </td></tr></table>
-
-<h3 align="center">🤖 Paulo Skills</h3>
-
-[Paulo Skills](https://github.com/paulocoutinhox/skills) is a collection of reusable skills for AI coding agents, including Google Antigravity.
-
-Install all skills for your Antigravity user account with the [Skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later):
-
-```bash
-npx skills add paulocoutinhox/skills -g -a antigravity -s '*' -y
-```
-
-The skills are installed in `~/.gemini/config/skills/`. In Antigravity, ask the agent to use a skill by name, for example: "Use the code-developer skill to implement this feature."
-
-Run the same installation command to update the collection. See the [installation guide](https://github.com/paulocoutinhox/skills/blob/main/docs/installation.md) for more options.
 
 <h3 align="center">🏢 Organizations</h3>
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet">
+    <path d="M64 18 118 110 10 110Z" fill="#7C3AED"/>
+    <path d="M64 18 64 78 10 110Z" fill="#2563EB"/>
+    <path d="M64 78 118 110 10 110Z" fill="#22D3EE"/>
+</svg>
